@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <h1>My Portfolio</h1>
+    <ul>
+      <li><button onclick="showSection('about')">About</button></li>
+      <li><button onclick="showSection('projects')">Projects</button></li>
+      <li><button onclick="showSection('contact')">Contact</button></li>
+    </ul>
+  </nav>
+
+<section id="about">
+  <div class="about-card">
+    <h2 class="about-title">About Me</h2>
+    <p>Hello! 👋 I'm a <span class="highlight">passionate developer</span> who loves building web apps and learning new technologies.</p>
+    <p>I enjoy working with <span class="highlight">HTML, CSS, JavaScript, React</span>, and I’m exploring backend frameworks too!</p>
+    <p>🚀 Goal: To become a <span class="highlight">full-stack developer</span> and contribute to impactful projects.</p>
+
+    <h3>My Skills</h3>
+    <div class="skill">
+      <p>HTML & CSS</p>
+      <div class="progress"><span style="width:90%"></span></div>
+    </div>
+    <div class="skill">
+      <p>JavaScript</p>
+      <div class="progress"><span style="width:80%"></span></div>
+    </div>
+    <div class="skill">
+      <p>Python</p>
+      <div class="progress"><span style="width:85%"></span></div>
+    </div>
+    <div class="skill">
+      <p>Machine Learning</p>
+      <div class="progress"><span style="width:70%"></span></div>
+    </div>
+  </div>
+</section>
+
+
+  <section id="projects" class="hidden">
+    <h2>Projects</h2>
+
+    <div class="card">
+      <h3>📝 To-Do List</h3>
+      <input type="text" id="taskInput" placeholder="Enter a new task">
+      <button id="addTaskBtn">Add Task</button>
+      <ul id="taskList"></ul>
+    </div>
+
+  
+    <div class="card">
+      <h3>🛍️ Product Page</h3>
+      <div class="controls">
+        <select id="categoryFilter">
+          <option value="all">All Categories</option>
+          <option value="electronics">Electronics</option>
+          <option value="clothing">Clothing</option>
+        </select>
+        <select id="priceFilter">
+          <option value="all">All Prices</option>
+          <option value="low">Below $50</option>
+          <option value="high">Above $50</option>
+        </select>
+        <select id="sortProducts">
+          <option value="rating">Sort by Rating</option>
+          <option value="price">Sort by Price</option>
+        </select>
+      </div>
+      <div id="productList"></div>
+    </div>
+  </section>
+
+  <section id="contact" class="hidden">
+    <h2>Contact Me</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message ✉️</button>
+    </form>
+  </section>
+
+  <script src="script.js"></script>
+ 
+<footer>
+  <p>© 2025 Falguni Chakraborty. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
